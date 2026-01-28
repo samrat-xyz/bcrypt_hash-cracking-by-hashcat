@@ -15,7 +15,9 @@ Do NOT use these techniques on real systems without permission.
 ## Usage
 
 ```bash
-git clone 
-cd 
+git clone https://github.com/samrat-xyz/bcrypt_hash-cracking-by-hashcat.git
+cd bcrypt_hash-cracking-by-hashcat
+hashcat -m 3200 -a 0 bcrypt_hash.txt /usr/share/wordlists/rockyou.txt
+hashcat -m 3200 bcrypt_hash.txt --show 
 
 
